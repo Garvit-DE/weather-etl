@@ -3,7 +3,7 @@ def to_dataframe(raw: dict, city: str) -> pd.DataFrame:
 	df = pd.DataFrame(raw["hourly"])
 	df = df.rename(columns={
 		"time": "timestamp",
-		"temprature_2m": "temp_c",
+		"temperature_2m": "temp_c",
 		"relative_humidity_2m": "humidity_pct",
 		"wind_speed_10m": "wind_kmh",
 	})
