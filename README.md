@@ -34,7 +34,7 @@ git clone https://github.com/Garvit-DE/weather-etl.git
 cd weather-etl
 python -m venv .venv
 .venv\Scripts\activate
-pip install requests pandas pytest
+pip install -r requirements.txt
 ```
 
 ## Run
